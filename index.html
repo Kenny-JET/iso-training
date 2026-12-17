@@ -201,6 +201,89 @@ th .ico.sm{margin-right:5px}
 .zone.prod th{background:#fbf6ec}.zone.office th{background:#f2f7fc}
 .zone tbody tr:last-child td{border-bottom:0}
 @media(max-width:700px){.zone tbody tr:last-child{border-bottom:0}.zone-head h3{font-size:18px}}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}
+@media(max-width:820px){.pillars{grid-template-columns:repeat(2,1fr)}}
+.pillar{border-radius:14px;padding:18px 14px;text-align:center;color:#fff}
+.pillar .ico{width:32px;height:32px;margin-bottom:8px}
+.pillar b{display:block;font-size:16.5px;line-height:1.45}
+.pillar small{opacity:.92;line-height:1.5;display:block;margin-top:4px}
+.pillar.pq{background:var(--blue)}.pillar.pe{background:var(--green)}.pillar.ps{background:var(--amber)}.pillar.pr{background:var(--red2)}
+.commit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:820px){.commit{grid-template-columns:1fr}}
+.commit .card{padding:16px}
+.commit ul{margin:8px 0 0;padding:0;list-style:none}
+.commit li{display:flex;gap:9px;padding:6px 0;line-height:1.6;color:#33424f;font-size:14.5px}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:12.5px;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.org{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px 18px;margin-top:14px}
+.org-top{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap}
+.org-box{border:1.5px solid #9db8cf;border-radius:12px;background:#f7fafc;padding:12px 16px;text-align:center;line-height:1.45}
+.org-box b{display:block;font-size:16px}
+.org-box small{color:var(--mut);font-size:12px;line-height:1.45;display:block}
+.org-box.ceo{background:var(--ink);color:#fff;border-color:var(--ink);min-width:190px;padding:14px 22px}
+.org-box.ceo b{font-size:24px;letter-spacing:.06em}
+.org-box.ceo small{color:#c7d3df}
+.org-box.mr{background:#fdecec;border-color:#e5a3a3;min-width:190px}
+.org-box.mr b{color:var(--red2);font-size:19px}
+.org-link{width:54px;height:2px;background:#8aa0b4;position:relative;flex:none}
+.org-link::after{content:"向 CEO 匯報";position:absolute;left:50%;top:-21px;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;color:var(--mut);font-weight:700}
+.org-stem{width:2px;height:26px;background:#8aa0b4;margin:0 auto}
+.org-depts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;border-top:2px solid #8aa0b4;padding-top:16px}
+@media(max-width:820px){.org-depts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.org-depts{grid-template-columns:1fr}.org-link{width:2px;height:30px}.org-link::after{left:10px;top:50%;transform:translateY(-50%)}.org-top{flex-direction:column}}
+.org-box.dept{position:relative}
+.org-box.dept::before{content:"";position:absolute;left:50%;top:-17px;width:2px;height:15px;background:#8aa0b4}
+.org-box.out{border:3.5px solid var(--ink);background:#fff}
+.outtag{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;background:var(--ink);color:#fff;border-radius:999px;padding:2px 9px}
+.loctag{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;background:#e3eef7;color:#114a75;border-radius:999px;padding:2px 9px}
+.cfd{margin-top:16px;border:1.5px dashed #9db8cf;border-radius:14px;padding:14px;background:#fbfcfe}
+.cfd h3{justify-content:center;text-align:center}
+.cfd-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:10px}
+@media(max-width:820px){.cfd-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.cfd-grid{grid-template-columns:1fr}}
+.legend .sw{display:inline-block;width:16px;height:12px;border:3px solid var(--ink);border-radius:3px;margin-right:6px;vertical-align:-1px;background:#fff}
+.person{display:flex;gap:16px;align-items:center}
+.person .avatar{flex:none;width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:21px;background:var(--red2)}
+.person .avatar.dmr{background:var(--blue)}
+.person .name{font-size:27px;font-weight:800;line-height:1.2}
+.person p{margin:4px 0 0}
+.duties{margin:10px 0 0;padding:0;list-style:none}
+.duties li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);line-height:1.6;color:#33424f}
+.duties li:last-child{border-bottom:0}
+.duties .ico{color:var(--red2);margin-top:2px}
+.stdrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stdrow .chip{font-weight:700}
+.posted{display:flex;gap:14px;align-items:center;background:#fff8ec;border:1.5px solid #e8c87e;border-radius:14px;padding:16px 20px;margin-top:16px;color:#5b4514;line-height:1.65}
+.posted .ibadge{margin:0;flex:none;background:#fff;color:var(--amber)}
+.posted b{font-size:18px;color:#3d2c08}
+.posted p{margin:2px 0 0}
+.policy-doc{background:#fff;border:7px double #111;color:#111;max-width:900px;margin:18px auto 0;padding:42px 52px 36px;font-family:Arial,Helvetica,sans-serif}
+.policy-doc .doc-head{display:flex;align-items:center;gap:18px;margin-bottom:30px}
+.policy-doc .doc-head img{width:76px;height:76px;object-fit:contain;flex:none}
+.policy-doc .doc-head h3{font-size:clamp(25px,4vw,38px);font-weight:500;line-height:1.2;margin:0;color:#111}
+.policy-doc p{font-size:16.5px;line-height:1.55;margin:0 0 26px}
+.policy-doc ol{margin:0;padding-left:24px}
+.policy-doc li{font-size:16.5px;line-height:1.55;padding-left:4px;margin-bottom:7px}
+.policy-doc .approval{text-align:right;margin-top:34px;font-size:16.5px;line-height:2}
+.policy-doc .approval .line{display:inline-block;min-width:190px;border-bottom:1.5px solid #111;text-align:center}
+.doc-code{max-width:900px;margin:14px auto 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;text-decoration:underline;text-underline-offset:3px}
+.doc-code span{color:#1a0dab}
+@media(max-width:640px){.policy-doc{padding:26px 20px 24px}.policy-doc .doc-head{gap:12px;margin-bottom:22px}.policy-doc .doc-head img{width:52px;height:52px}.policy-doc p,.policy-doc li,.policy-doc .approval{font-size:15px}.policy-doc .approval .line{min-width:130px}.posted{align-items:flex-start}}
+.org-head{position:relative;min-height:196px;max-width:980px;margin:0 auto}
+.org-head svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.org-head .ceo{position:absolute;left:50%;top:0;transform:translateX(-50%);width:250px;min-width:0}
+.org-head .mr{position:absolute;left:calc(50% + 96px);top:104px;width:250px;min-width:0;padding:13px 16px}
+.org-bus{height:26px;border-top:2px solid #8aa0b4;margin:0 5.4%}
+.org-depts{grid-template-columns:repeat(9,1fr);border-top:0;padding-top:0;gap:8px}
+.org-box.dept{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:124px;padding:12px 6px}
+.org-box.dept b{font-size:13.5px;line-height:1.4}
+.org-box.dept::before{top:-27px;height:25px}
+.cfd-grid .org-box{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:96px;padding:12px 8px}
+.cfd-grid .org-box b{font-size:14.5px;line-height:1.4}
+.org .legend{justify-content:center;font-size:13.5px}
+@media(max-width:980px){.org-head .ceo{width:220px}.org-head .mr{width:220px;left:calc(50% + 78px)}}
+@media(max-width:900px){.org-depts{grid-template-columns:repeat(3,1fr)}.org-bus{display:none}.org-box.dept::before{display:none}.org-box.dept{min-height:92px}}
+@media(max-width:640px){.org-head{min-height:186px}.org-head .ceo{width:176px}.org-head .mr{width:calc(50% - 16px);left:calc(50% + 16px);top:100px}.org-head .mr b{font-size:17px}.cfd-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.org-depts{grid-template-columns:repeat(2,1fr)}.cfd-grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -252,7 +335,142 @@ th .ico.sm{margin-right:5px}
  </div>
 </section>
 
-<!-- 3 為何整合 -->
+<!-- 3 方針 -->
+<section class="slide" id="s-policy" data-title="質量、環境及職安健方針">
+ <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>領導與承諾 · <span class="code">MSM-05 A1</span></div>
+ <h2>質量、環境及職業健康安全方針</h2>
+ <p class="lead">公司在競爭激烈的市場中發展，方針的基本原則是四件事：</p>
+ <div class="pillars">
+  <div class="pillar pq"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg><b>合格產品與服務</b><small>提供符合要求的產品和服務</small></div>
+  <div class="pillar pe"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg><b>環境保護</b><small>推行環境保護</small></div>
+  <div class="pillar ps"><svg class="ico" aria-hidden="true"><use href="#i-building"/></svg><b>改善工作環境</b><small>持續改善工作環境</small></div>
+  <div class="pillar pr"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><b>保障員工</b><small>員工健康與安全受到保護</small></div>
+ </div>
+ <h3 style="display:flex;align-items:center;gap:9px;margin:18px 0 12px"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg>11 項承諾</h3>
+ <div class="commit">
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg>方向與目標</h3><ul>
+   <li><span class="num">1</span><span>方針切合公司價值觀與處境，支持公司策略方向</span></li>
+   <li><span class="num">2</span><span>為建立目標提供框架，確保達成目標的行動落實</span></li></ul></div>
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>守法合規</h3><ul>
+   <li><span class="num">3</span><span>遵守產品銷售地國家、地方政府、地區及客戶的法規、標準與其他要求</span></li>
+   <li><span class="num">4</span><span>遵守國家及地方政府有關環境保護與職業健康安全的法規、標準與其他要求</span></li></ul></div>
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg>體系與改善</h3><ul>
+   <li><span class="num">5</span><span>建立、實施、維持並持續改善符合 ISO 9001:2015、ISO 14001:2015 與 ISO 45001 的管理體系；透過方針、目標、管理評審與行動提升績效，並以內部審核、外部審核及管理評審檢討方針的持續適宜性</span></li>
+   <li><span class="num">9</span><span>持續改善管理體系，提升整體環境績效</span></li></ul></div>
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>人與安全</h3><ul>
+   <li><span class="num">6</span><span>建立、實施並維持員工諮詢與參與過程</span></li>
+   <li><span class="num">7</span><span>評估風險，預防或減低職安健風險，防止人身傷害或健康受損</span></li></ul></div>
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>環保行動</h3><ul>
+   <li><span class="num">8</span><span>節約能源與資源、可持續利用資源、使用環保物料／工藝／設備／設施，預防及減少任何污染物或廢物排放，持續改善環境表現</span></li></ul></div>
+  <div class="card"><h3><svg class="ico" aria-hidden="true"><use href="#i-volume"/></svg>傳達與公開</h3><ul>
+   <li><span class="num">10</span><span>透過培訓或宣傳傳達方針；各級員工理解並執行適用的法規與體系要求</span></li>
+   <li><span class="num">11</span><span>方針可透過電郵、文件分發、培訓或宣傳，按需要提供予相關方</span></li></ul></div>
+ </div>
+ <div class="src">來源：<b>MSM-05 A1《質量、環境及職業健康安全方針》</b>（REV02）</div>
+</section>
+
+<!-- 4 方針原件 -->
+<section class="slide" id="s-policy-original" data-title="方針原件">
+ <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>領導與承諾 · <span class="code">MSM-05 A1</span></div>
+ <h2>方針原件</h2>
+ <p class="lead">以下為方針文件原件，英文原文照錄。</p>
+ <div class="posted">
+  <span class="ibadge s"><svg class="ico lg" aria-hidden="true"><use href="#i-eye"/></svg></span>
+  <div><b>方針張貼在辦公室當眼位置</b><p>讓員工日常出入時都看得見，隨時對照自己的工作。</p></div>
+ </div>
+ <div class="policy-doc" lang="en">
+  <div class="doc-head"><img src="data:image/png;base64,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" alt=""><h3>Quality, Environmental and OH&amp;S Policy</h3></div>
+  <p>The basics of this policy is to provide conforming products and services, implement environment protection, and committed to continually improve the work environment and to give assurance to employees that their health and safety are being protected.</p>
+  <p style="margin-bottom:8px">Employees at all levels shall understand that the company is in a competitive market. The company's development is based on the following commitments:</p>
+  <ol>
+   <li>This policy is applicable to the values and context of the company, and supports the company’s strategic direction.</li>
+   <li>Provide a framework to establish the objectives, ensure that the actions taken to achieve them are carried out.</li>
+   <li>Comply with the statutory and regulatory, standards and other requirements associated with the products of the country, local government, the regions where the products will be sold, and customers.</li>
+   <li>Comply with the statutory and regulatory, standards and other requirements associated with environment protection and occupational health and safety of the country and local government.</li>
+   <li>Establish, implement, maintain and continually improve the management system that comply with the requirements of ISO9001:2015, ISO14001:2015 and ISO45001, ensure its management system performance are effective and enhanced through the policy, objectives, management review and actions taken to achieve them. Review the policy’s continuing suitability by conducting internal and external audits and management reviews.</li>
+   <li>Establish, implement and maintain a process for consultation and participation of workers.</li>
+   <li>Assess the risks to prevent or minimize OH&amp;S risks, and prevent personal injury or ill health.</li>
+   <li>Promoting the actions to environment protection, saving energy and resources, sustainable utilization of resources, the use of environmental friendly materials, processes, equipment and facilities to prevent and reduce the emission or discharge of any type of pollutant or waste, and continually improve its environmental behavior.</li>
+   <li>Continually improve the management system to enhance overall environmental performance.</li>
+   <li>Convey and communicate this policy by training or publicity. Employees at all levels shall understand and implement applicable statutory and regulatory and system requirements.</li>
+   <li>This policy can be provided to interested parties via email, document distribution, training or publicity, as appropriate.</li>
+  </ol>
+  <div class="approval">Approval By:<span class="line">&nbsp;</span><br>Effective Date: <span class="line">16 Oct., 2020</span></div>
+ </div>
+ <div class="doc-code">MSM-05 A1/REV<span>02</span></div>
+</section>
+
+<!-- 5 組織架構 -->
+<section class="slide" id="s-org" data-title="組織架構">
+ <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>領導與承諾 · <span class="code">MSM-05 A2</span></div>
+ <h2>組織架構</h2>
+ <p class="lead">CEO 之下，MR 直接向 CEO 匯報，位置低 CEO 一級；九個部門各司其職，Customer Fulfillment Department 之下再分五個單位。</p>
+ <div class="org" lang="en">
+  <div class="org-head">
+   <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="50" y1="31" x2="50" y2="100" stroke="#8aa0b4" stroke-width="2" vector-effect="non-scaling-stroke"/><line x1="50" y1="74" x2="61" y2="74" stroke="#8aa0b4" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+   <div class="org-box ceo"><b>CEO</b></div>
+   <div class="org-box mr"><b>MR</b><small>Management Representative</small></div>
+  </div>
+  <div class="org-bus" aria-hidden="true"></div>
+  <div class="org-depts">
+   <div class="org-box dept out"><b>R&amp;D Department</b></div>
+   <div class="org-box dept out"><b>HR Department</b><span class="loctag">NS/CH</span></div>
+   <div class="org-box dept out"><b>Accounts Department</b></div>
+   <div class="org-box dept"><b>Customer Fulfillment Department</b></div>
+   <div class="org-box dept"><b>Cost and Business Development Department</b></div>
+   <div class="org-box dept"><b>Engineering Department</b><span class="loctag">NS/CH</span></div>
+   <div class="org-box dept"><b>Electronic Data Processing Department</b></div>
+   <div class="org-box dept"><b>Systems and Compliance Department</b></div>
+   <div class="org-box dept"><b>Administration Department</b></div>
+  </div>
+  <div class="cfd">
+   <h3><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Under Customer Fulfillment Department</h3>
+   <div class="cfd-grid">
+    <div class="org-box out"><b>PPC, CFD</b></div>
+    <div class="org-box"><b>Procurement, CFD</b></div>
+    <div class="org-box"><b>Customer Fulfillment Department</b></div>
+    <div class="org-box"><b>Outbound Logistics, CFD</b></div>
+    <div class="org-box"><b>Inbound Logistics, CFD</b></div>
+   </div>
+  </div>
+  <div class="legend"><span><span class="sw"></span>Note: The Divisions marked in bold-line black box are not covered by QMS certification</span></div>
+ </div>
+ <div class="src">來源：<b>MSM-05 A2《組織架構圖》</b>（REV02）</div>
+</section>
+
+<!-- 6 管理者代表 -->
+<section class="slide" id="s-mr" data-title="管理者代表 MR 與 DMR">
+ <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>領導與承諾 · <span class="code">OP-B01 F1</span></div>
+ <h2>管理者代表任命</h2>
+ <p class="lead">最高管理者任命管理者代表（MR）與副管理者代表（DMR），負責三個管理體系。</p>
+ <div class="grid g2">
+  <div class="card">
+   <div class="person"><div class="avatar" aria-hidden="true">KF</div><div><span class="tag tr">MR · 管理者代表</span><div class="name">Kenny Fung</div><p>向最高管理者匯報管理體系績效</p></div></div>
+   <div class="stdrow"><span class="chip">ISO 9001:2015（GB/T 19001-2016）</span><span class="chip">ISO 14001:2015（GB/T 24001-2016）</span><span class="chip">ISO 45001:2018（GB/T 45001-2020）</span></div>
+   <ul class="duties">
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-checkcircle"/></svg><span>確保管理體系符合相關標準的要求</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-target"/></svg><span>確保各過程獲得預期輸出</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-chart"/></svg><span>向最高管理者報告管理體系績效及改進機會，適用時包括環境績效</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-users"/></svg><span>確保在整個公司中推動以顧客為關注焦點</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-layers"/></svg><span>策劃和實施管理體系變更時，保持體系完整性</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-globe"/></svg><span>負責管理體系與外界溝通，如第三方認證審核安排</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-flag"/></svg><span>公司賦予的管理體系其他職責和權限</span></li>
+   </ul>
+  </div>
+  <div class="card">
+   <div class="person"><div class="avatar dmr" aria-hidden="true">NL</div><div><span class="tag tq">DMR · 副管理者代表</span><div class="name">Ng Chi Lin</div><p>管理者代表的代理人</p></div></div>
+   <ul class="duties">
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-hand"/></svg><span>協助 MR 開展管理體系的各項工作</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-swap"/></svg><span>MR 不在公司時，替代其履行職責</span></li>
+    <li><svg class="ico sm" aria-hidden="true"><use href="#i-clipboard"/></svg><span>執行 MR 分派的職責</span></li>
+   </ul>
+   <div class="note" style="margin-top:16px"><b>為何重要？</b>MR 是體系與最高管理者之間的橋樑——審核安排、績效報告、改進機會，都經 MR 上達；MR 不在時由 DMR 代行，體系不會停擺。</div>
+  </div>
+ </div>
+ <div class="src">來源：<b>OP-B01 F1《管理者代表任命書》</b>（REV01）</div>
+</section>
+
+<!-- 6 為何整合 -->
 <section class="slide" id="s-why" data-title="為何一個整合體系">
  <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>核心理念</div>
  <h2>為何要用一個整合體系？</h2>
@@ -835,7 +1053,7 @@ var slides=[].slice.call(document.querySelectorAll('.slide'));
 var cur=0;
 var stage=document.getElementById('stage');
 var jump=document.getElementById('jump');
-[['封面','s-cover'],['結構','s-structure'],['9001','s-q-core'],['14001','s-e-core'],['45001','s-s-core'],['文件','s-docs'],['表格','s-forms'],['實例','s-real-env'],['測驗','s-quiz']].forEach(function(j){
+[['封面','s-cover'],['方針','s-policy'],['方針原件','s-policy-original'],['架構','s-org'],['MR','s-mr'],['結構','s-structure'],['9001','s-q-core'],['14001','s-e-core'],['45001','s-s-core'],['文件','s-docs'],['表格','s-forms'],['實例','s-real-env'],['測驗','s-quiz']].forEach(function(j){
  var b=document.createElement('button');b.type='button';b.textContent=j[0];b.setAttribute('data-go',j[1]);jump.appendChild(b);
 });
 function indexOfId(id){for(var i=0;i<slides.length;i++){if(slides[i].id===id)return i;}return 0;}
