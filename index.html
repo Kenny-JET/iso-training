@@ -438,7 +438,42 @@ th .ico.sm{margin-right:5px}
  <div class="src">來源：<b>MSM-05 A2《組織架構圖》</b>（REV02）</div>
 </section>
 
-<!-- 6 管理者代表 -->
+<!-- 6 最高管理者 -->
+<section class="slide" id="s-top" data-title="最高管理者（Top Management）：CEO">
+ <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>領導與承諾 · <span class="code">OP-B01</span></div>
+ <h2>最高管理者（Top Management）：CEO</h2>
+ <p class="lead">OP-B01 §3.1 明確定義：最高管理者（Top Management）就是 <b>Chief Executive Officer（CEO）</b>。§4.3.1 列出 CEO 共 24 項職責（a–x），歸納為六組：</p>
+ <div class="grid g3">
+  <div class="card"><span class="ibadge r"><svg class="ico lg" aria-hidden="true"><use href="#i-compass"/></svg></span><h3>定方向</h3><ul class="tick">
+   <li>確定公司目標同策略方向</li>
+   <li>確保質量、環境及職安健目標同策略方向一致</li>
+   <li>授權批准方針、手冊同程序文件</li></ul></div>
+  <div class="card"><span class="ibadge q"><svg class="ico lg" aria-hidden="true"><use href="#i-users"/></svg></span><h3>任命與資源</h3><ul class="tick">
+   <li>任命／免任高級管理人員</li>
+   <li>任命管理者代表（MR）</li>
+   <li>確保管理體系所需資源</li></ul></div>
+  <div class="card"><span class="ibadge n"><svg class="ico lg" aria-hidden="true"><use href="#i-layers"/></svg></span><h3>領導體系</h3><ul class="tick">
+   <li>作為管理體系最高管理者</li>
+   <li>將體系要求融入業務過程</li>
+   <li>推動過程方法同基於風險思維</li>
+   <li>確保體系達到預期結果</li>
+   <li>推動改進</li></ul></div>
+  <div class="card"><span class="ibadge q"><svg class="ico lg" aria-hidden="true"><use href="#i-scale"/></svg></span><h3>客戶與法規</h3><ul class="tick">
+   <li>確定並滿足客戶同法規要求</li>
+   <li>處理影響產品服務符合性同客戶滿意度嘅風險和機遇</li>
+   <li>致力提升客戶滿意度</li></ul></div>
+  <div class="card"><span class="ibadge s"><svg class="ico lg" aria-hidden="true"><use href="#i-clipboard"/></svg></span><h3>管理評審</h3><ul class="tick">
+   <li>確保進行管理評審</li></ul></div>
+  <div class="card"><span class="ibadge s"><svg class="ico lg" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>職安健</h3><ul class="tick">
+   <li>建立支持職安健體系預期結果嘅文化</li>
+   <li>保護報告事件、危害、風險同機遇嘅員工免受報復</li>
+   <li>確保員工諮詢與參與</li>
+   <li>支持環境、健康及安全委員會</li></ul></div>
+ </div>
+ <div class="src">來源：<b>OP-B01《Roles, Responsibilities and Authorities Management Procedure》</b></div>
+</section>
+
+<!-- 7 管理者代表 -->
 <section class="slide" id="s-mr" data-title="管理者代表 MR 與 DMR">
  <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>領導與承諾 · <span class="code">OP-B01 F1</span></div>
  <h2>管理者代表任命</h2>
@@ -1053,7 +1088,7 @@ var slides=[].slice.call(document.querySelectorAll('.slide'));
 var cur=0;
 var stage=document.getElementById('stage');
 var jump=document.getElementById('jump');
-[['封面','s-cover'],['方針','s-policy'],['方針原件','s-policy-original'],['架構','s-org'],['MR','s-mr'],['結構','s-structure'],['9001','s-q-core'],['14001','s-e-core'],['45001','s-s-core'],['文件','s-docs'],['表格','s-forms'],['實例','s-real-env'],['測驗','s-quiz']].forEach(function(j){
+[['封面','s-cover'],['方針','s-policy'],['方針原件','s-policy-original'],['架構','s-org'],['最高管理者','s-top'],['MR','s-mr'],['結構','s-structure'],['9001','s-q-core'],['14001','s-e-core'],['45001','s-s-core'],['文件','s-docs'],['表格','s-forms'],['實例','s-real-env'],['測驗','s-quiz']].forEach(function(j){
  var b=document.createElement('button');b.type='button';b.textContent=j[0];b.setAttribute('data-go',j[1]);jump.appendChild(b);
 });
 function indexOfId(id){for(var i=0;i<slides.length;i++){if(slides[i].id===id)return i;}return 0;}
